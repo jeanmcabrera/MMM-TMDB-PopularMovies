@@ -1,0 +1,6 @@
+{
+  "name": "MMM-TMDB-PopularMovies",
+  "version": "1.0.0",
+  "description": "MagicMirror² module - Popular movies from TMDB (movie/popular)",
+  "main": "MMM-TMDB-PopularMovies.js"
+}
